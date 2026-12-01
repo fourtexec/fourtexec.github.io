@@ -10,7 +10,7 @@ its own. The only dependency is `libc`.
 | channel | version | released | get it |
 | --- | --- | --- | --- |
 | stable | [1.0.1](https://github.com/fourtexec/nash/releases/tag/v1.0.1) | 2026-11-27 | `nash update` |
-| dev | [dev45](https://github.com/fourtexec/nash/releases/tag/dev45) | 2026-11-28 | `nash update dev` |
+| dev | [dev48](https://github.com/fourtexec/nash/releases/tag/dev48) | 2026-12-01 | `nash update dev` |
 
 ## Install
 
@@ -41,28 +41,28 @@ nash update --list   # what there is for your system
 | macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-macos-aarch64) | 1.4 MB |
 | macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-macos-x86_64) | 1.5 MB |
 
-## Development build dev45
+## Development build dev48
 
 | platform | file | size |
 | --- | --- | --- |
-| Android (Termux) aarch64 | [nash-android-aarch64](https://github.com/fourtexec/nash/releases/download/dev45/nash-android-aarch64) | 1.3 MB |
-| Linux aarch64 | [nash-linux-aarch64](https://github.com/fourtexec/nash/releases/download/dev45/nash-linux-aarch64) | 1.5 MB |
-| Linux x86_64 | [nash-linux-x86_64](https://github.com/fourtexec/nash/releases/download/dev45/nash-linux-x86_64) | 1.7 MB |
-| macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/nash/releases/download/dev45/nash-macos-aarch64) | 1.3 MB |
-| macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/nash/releases/download/dev45/nash-macos-x86_64) | 1.4 MB |
+| Android (Termux) aarch64 | [nash-android-aarch64](https://github.com/fourtexec/nash/releases/download/dev48/nash-android-aarch64) | 1.6 MB |
+| Linux aarch64 | [nash-linux-aarch64](https://github.com/fourtexec/nash/releases/download/dev48/nash-linux-aarch64) | 1.8 MB |
+| Linux x86_64 | [nash-linux-x86_64](https://github.com/fourtexec/nash/releases/download/dev48/nash-linux-x86_64) | 2.0 MB |
+| macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/nash/releases/download/dev48/nash-macos-aarch64) | 1.6 MB |
+| macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/nash/releases/download/dev48/nash-macos-x86_64) | 1.7 MB |
 
 ## Latest changes
 
+- 2026-12-01 — optimization ([f829f12](https://github.com/fourtexec/nash/commit/f829f12cb3fc85e39a8a6ef2abca76490c6c5c5e))
+- 2026-12-01 — change nashed version ([becf77f](https://github.com/fourtexec/nash/commit/becf77fa3f9a8e22c6fc4fc4f0e48e268403f98f))
+- 2026-12-01 — Update release.yml ([267b29b](https://github.com/fourtexec/nash/commit/267b29bf7ede268bf56071479613218612c64ca6))
+- 2026-12-01 — add plugins ([f661003](https://github.com/fourtexec/nash/commit/f6610037178976031326beea9df0db05ceff8990))
 - 2026-11-28 — renew version fixed ([9742cb9](https://github.com/fourtexec/nash/commit/9742cb9ac8e58eb27e38eb392276a45b500f7613))
 - 2026-11-28 — renew version ([98dd584](https://github.com/fourtexec/nash/commit/98dd5844ff4e2ce1fe9bc73bd870ea35c639f601))
 - 2026-11-28 — fix nashed install ([a393a43](https://github.com/fourtexec/nash/commit/a393a433a172cc2493ae23f4a2bda64911d86b03))
 - 2026-11-28 — add nashed ([4f8c9ec](https://github.com/fourtexec/nash/commit/4f8c9ec234c4116fd535067197fea7742e3e6e26))
 - 2026-11-28 — optimized fixed ([2b3ee8d](https://github.com/fourtexec/nash/commit/2b3ee8d3c3ea9bf6c5fa4b63aecd52042be485ca))
 - 2026-11-28 — optimize ([2b7212e](https://github.com/fourtexec/nash/commit/2b7212e23bd5354c4432a85b49bc5546a75ee0d0))
-- 2026-11-27 — make a normal logo, normal version number and fix a bug ([d755702](https://github.com/fourtexec/nash/commit/d755702641ccb7b0338fcc7db599aa2c83d89534))
-- 2026-11-27 — fix logos again ([4063eb1](https://github.com/fourtexec/nash/commit/4063eb1f9c3b754f05f05d2d2201058203e0de27))
-- 2026-11-27 — fix logos ([80abc1b](https://github.com/fourtexec/nash/commit/80abc1b795fad6b81565a2cbcd35f93506f44391))
-- 2026-11-27 — add the logo with out ратула ([9153786](https://github.com/fourtexec/nash/commit/9153786e9ccd24de88f4f317cab8420b7feff6ea))
 
 ## All releases
 
@@ -76,6 +76,9 @@ nash update --list   # what there is for your system
 | [0.1.0.7](https://github.com/fourtexec/nash/releases/tag/v0.1.0.7) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
 | [0.1.0.5](https://github.com/fourtexec/nash/releases/tag/v0.1.0.5) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
 | [0.1.0](https://github.com/fourtexec/nash/releases/tag/v0.1.0) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
+| [dev48](https://github.com/fourtexec/nash/releases/tag/dev48) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
+| [dev47](https://github.com/fourtexec/nash/releases/tag/dev47) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
+| [dev46](https://github.com/fourtexec/nash/releases/tag/dev46) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
 | [dev45](https://github.com/fourtexec/nash/releases/tag/dev45) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
 | [dev44](https://github.com/fourtexec/nash/releases/tag/dev44) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
 | [dev43](https://github.com/fourtexec/nash/releases/tag/dev43) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
@@ -93,8 +96,5 @@ nash update --list   # what there is for your system
 | [dev30](https://github.com/fourtexec/nash/releases/tag/dev30) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
 | [dev29](https://github.com/fourtexec/nash/releases/tag/dev29) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
 | [dev28](https://github.com/fourtexec/nash/releases/tag/dev28) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
-| [dev27](https://github.com/fourtexec/nash/releases/tag/dev27) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
-| [dev26](https://github.com/fourtexec/nash/releases/tag/dev26) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
-| [dev25](https://github.com/fourtexec/nash/releases/tag/dev25) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
 
 Source code and issues: [github.com/fourtexec/nash](https://github.com/fourtexec/nash).
