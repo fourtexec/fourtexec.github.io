@@ -9,8 +9,8 @@ its own. The only dependency is `libc`.
 
 | channel | version | released | get it |
 | --- | --- | --- | --- |
-| stable | [1.0.1](https://github.com/fourtexec/nash/releases/tag/v1.0.1) | 2026-11-27 | `nash update` |
-| dev | [dev52](https://github.com/fourtexec/nash/releases/tag/dev52) | 2026-12-10 | `nash update dev` |
+| stable | [1.0.1](https://github.com/fourtexec/squash/releases/tag/v1.0.1) | 2026-11-27 | `nash update` |
+| dev | [dev52](https://github.com/fourtexec/squash/releases/tag/dev52) | 2026-12-10 | `nash update dev` |
 
 ## Install
 
@@ -35,66 +35,64 @@ nash update --list   # what there is for your system
 
 | platform | file | size |
 | --- | --- | --- |
-| Android (Termux) aarch64 | [nash-android-aarch64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-android-aarch64) | 1.4 MB |
-| Linux aarch64 | [nash-linux-aarch64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-linux-aarch64) | 1.5 MB |
-| Linux x86_64 | [nash-linux-x86_64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-linux-x86_64) | 1.7 MB |
-| macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-macos-aarch64) | 1.4 MB |
-| macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-macos-x86_64) | 1.5 MB |
+| Android (Termux) aarch64 | [nash-android-aarch64](https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-android-aarch64) | 1.4 MB |
+| Linux aarch64 | [nash-linux-aarch64](https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-linux-aarch64) | 1.5 MB |
+| Linux x86_64 | [nash-linux-x86_64](https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-linux-x86_64) | 1.7 MB |
+| macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-macos-aarch64) | 1.4 MB |
+| macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-macos-x86_64) | 1.5 MB |
 
 ## Development build dev52
 
 | platform | file | size |
 | --- | --- | --- |
-| Android (Termux) aarch64 | [nash-android-aarch64](https://github.com/fourtexec/nash/releases/download/dev52/nash-android-aarch64) | 1.6 MB |
-| Linux aarch64 | [nash-linux-aarch64](https://github.com/fourtexec/nash/releases/download/dev52/nash-linux-aarch64) | 1.8 MB |
-| Linux x86_64 | [nash-linux-x86_64](https://github.com/fourtexec/nash/releases/download/dev52/nash-linux-x86_64) | 2.1 MB |
-| macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/nash/releases/download/dev52/nash-macos-aarch64) | 1.6 MB |
-| macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/nash/releases/download/dev52/nash-macos-x86_64) | 1.7 MB |
+| Android (Termux) aarch64 | [nash-android-aarch64](https://github.com/fourtexec/squash/releases/download/dev52/nash-android-aarch64) | 1.6 MB |
+| Linux aarch64 | [nash-linux-aarch64](https://github.com/fourtexec/squash/releases/download/dev52/nash-linux-aarch64) | 1.8 MB |
+| Linux x86_64 | [nash-linux-x86_64](https://github.com/fourtexec/squash/releases/download/dev52/nash-linux-x86_64) | 2.1 MB |
+| macOS aarch64 | [nash-macos-aarch64](https://github.com/fourtexec/squash/releases/download/dev52/nash-macos-aarch64) | 1.6 MB |
+| macOS x86_64 | [nash-macos-x86_64](https://github.com/fourtexec/squash/releases/download/dev52/nash-macos-x86_64) | 1.7 MB |
 
 ## Latest changes
 
+- 2026-12-15 — Feature/sq cli ([065e11c](https://github.com/fourtexec/nash/commit/065e11ccb10b370603a8fd2bf5b31c799988f5a0))
+- 2026-12-15 — Fetch named plugins from fourtexec/squash-packages ([6d765bf](https://github.com/fourtexec/nash/commit/6d765bf79fcfb249e4478bfb45dcd8316f95de6f))
+- 2026-12-15 — Add sq for verified Squash installs, updates and .nap plugin installation ([8d2eee4](https://github.com/fourtexec/nash/commit/8d2eee4d150a69bbb09f39f27a2cddebf02bd4ab))
+- 2026-12-15 — Rebrand Nash as Squash and remove nashed ([a7ed4e1](https://github.com/fourtexec/nash/commit/a7ed4e199f2f44b114a9d51a3b9b149564c6f2fe))
+- 2026-12-15 — Rebrand Nash as Squash and remove nashed ([b8a5d43](https://github.com/fourtexec/nash/commit/b8a5d43d752ae0031839504b54e191f74aaeb9cf))
 - 2026-12-10 — Add AGENTS.md for AI coding agents ([5c7d3b1](https://github.com/fourtexec/nash/commit/5c7d3b13e7950dd3edef7c74bdd0df2e29d69995))
 - 2026-12-10 — Fix bugs across nash shell and nashed package manager ([155b9f9](https://github.com/fourtexec/nash/commit/155b9f9c3a5078cb25f4c2aebc4d0ab4e3a609f8))
 - 2026-12-02 — Package manager ([3386f15](https://github.com/fourtexec/nash/commit/3386f151d34533142d04bb9eb72074c2099e96cf))
 - 2026-12-01 — optimization ([f829f12](https://github.com/fourtexec/nash/commit/f829f12cb3fc85e39a8a6ef2abca76490c6c5c5e))
 - 2026-12-01 — change nashed version ([becf77f](https://github.com/fourtexec/nash/commit/becf77fa3f9a8e22c6fc4fc4f0e48e268403f98f))
-- 2026-12-01 — Update release.yml ([267b29b](https://github.com/fourtexec/nash/commit/267b29bf7ede268bf56071479613218612c64ca6))
-- 2026-12-01 — add plugins ([f661003](https://github.com/fourtexec/nash/commit/f6610037178976031326beea9df0db05ceff8990))
-- 2026-11-28 — renew version fixed ([9742cb9](https://github.com/fourtexec/nash/commit/9742cb9ac8e58eb27e38eb392276a45b500f7613))
-- 2026-11-28 — renew version ([98dd584](https://github.com/fourtexec/nash/commit/98dd5844ff4e2ce1fe9bc73bd870ea35c639f601))
-- 2026-11-28 — fix nashed install ([a393a43](https://github.com/fourtexec/nash/commit/a393a433a172cc2493ae23f4a2bda64911d86b03))
 
 ## All releases
 
 | version | channel | released | systems |
 | --- | --- | --- | --- |
-| [1.0.1](https://github.com/fourtexec/nash/releases/tag/v1.0.1) | stable | 2026-11-27 | Android (Termux), Linux, macOS |
-| [1.0.0](https://github.com/fourtexec/nash/releases/tag/v1.0.0) | stable | 2026-11-27 | Android (Termux), Linux, macOS |
-| [0.3.1](https://github.com/fourtexec/nash/releases/tag/v0.3.1) | stable | 2026-11-23 | Android (Termux), Linux, macOS |
-| [0.3.0](https://github.com/fourtexec/nash/releases/tag/v0.3.0) | stable | 2026-11-19 | Android (Termux), Linux, macOS |
-| [0.2.0](https://github.com/fourtexec/nash/releases/tag/v0.2.0) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
-| [0.1.0.7](https://github.com/fourtexec/nash/releases/tag/v0.1.0.7) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
-| [0.1.0.5](https://github.com/fourtexec/nash/releases/tag/v0.1.0.5) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
-| [0.1.0](https://github.com/fourtexec/nash/releases/tag/v0.1.0) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
-| [dev52](https://github.com/fourtexec/nash/releases/tag/dev52) | dev | 2026-12-10 | Android (Termux), Linux, macOS |
-| [dev51](https://github.com/fourtexec/nash/releases/tag/dev51) | dev | 2026-12-10 | Android (Termux), Linux, macOS |
-| [dev50](https://github.com/fourtexec/nash/releases/tag/dev50) | dev | 2026-12-10 | Android (Termux), Linux, macOS |
-| [dev49](https://github.com/fourtexec/nash/releases/tag/dev49) | dev | 2026-12-02 | Android (Termux), Linux, macOS |
-| [dev48](https://github.com/fourtexec/nash/releases/tag/dev48) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
-| [dev47](https://github.com/fourtexec/nash/releases/tag/dev47) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
-| [dev46](https://github.com/fourtexec/nash/releases/tag/dev46) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
-| [dev45](https://github.com/fourtexec/nash/releases/tag/dev45) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
-| [dev44](https://github.com/fourtexec/nash/releases/tag/dev44) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
-| [dev43](https://github.com/fourtexec/nash/releases/tag/dev43) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
-| [dev42](https://github.com/fourtexec/nash/releases/tag/dev42) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
-| [dev40](https://github.com/fourtexec/nash/releases/tag/dev40) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
-| [dev39](https://github.com/fourtexec/nash/releases/tag/dev39) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
-| [dev38](https://github.com/fourtexec/nash/releases/tag/dev38) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
-| [dev37](https://github.com/fourtexec/nash/releases/tag/dev37) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
-| [dev36](https://github.com/fourtexec/nash/releases/tag/dev36) | dev | 2026-11-23 | Android (Termux), Linux, macOS |
-| [dev35](https://github.com/fourtexec/nash/releases/tag/dev35) | dev | 2026-11-19 | Android (Termux), Linux, macOS |
-| [dev34](https://github.com/fourtexec/nash/releases/tag/dev34) | dev | 2026-11-16 | Android (Termux), Linux, macOS |
-| [dev33](https://github.com/fourtexec/nash/releases/tag/dev33) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
-| [dev32](https://github.com/fourtexec/nash/releases/tag/dev32) | dev | 2026-11-15 | Android (Termux), Linux, macOS |
+| [1.0.1](https://github.com/fourtexec/squash/releases/tag/v1.0.1) | stable | 2026-11-27 | Android (Termux), Linux, macOS |
+| [1.0.0](https://github.com/fourtexec/squash/releases/tag/v1.0.0) | stable | 2026-11-27 | Android (Termux), Linux, macOS |
+| [0.3.1](https://github.com/fourtexec/squash/releases/tag/v0.3.1) | stable | 2026-11-23 | Android (Termux), Linux, macOS |
+| [0.3.0](https://github.com/fourtexec/squash/releases/tag/v0.3.0) | stable | 2026-11-19 | Android (Termux), Linux, macOS |
+| [0.2.0](https://github.com/fourtexec/squash/releases/tag/v0.2.0) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
+| [0.1.0.7](https://github.com/fourtexec/squash/releases/tag/v0.1.0.7) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
+| [0.1.0.5](https://github.com/fourtexec/squash/releases/tag/v0.1.0.5) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
+| [0.1.0](https://github.com/fourtexec/squash/releases/tag/v0.1.0) | stable | 2026-11-15 | Android (Termux), Linux, macOS |
+| [dev52](https://github.com/fourtexec/squash/releases/tag/dev52) | dev | 2026-12-10 | Android (Termux), Linux, macOS |
+| [dev51](https://github.com/fourtexec/squash/releases/tag/dev51) | dev | 2026-12-10 | Android (Termux), Linux, macOS |
+| [dev50](https://github.com/fourtexec/squash/releases/tag/dev50) | dev | 2026-12-10 | Android (Termux), Linux, macOS |
+| [dev49](https://github.com/fourtexec/squash/releases/tag/dev49) | dev | 2026-12-02 | Android (Termux), Linux, macOS |
+| [dev48](https://github.com/fourtexec/squash/releases/tag/dev48) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
+| [dev47](https://github.com/fourtexec/squash/releases/tag/dev47) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
+| [dev46](https://github.com/fourtexec/squash/releases/tag/dev46) | dev | 2026-12-01 | Android (Termux), Linux, macOS |
+| [dev45](https://github.com/fourtexec/squash/releases/tag/dev45) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
+| [dev44](https://github.com/fourtexec/squash/releases/tag/dev44) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
+| [dev43](https://github.com/fourtexec/squash/releases/tag/dev43) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
+| [dev42](https://github.com/fourtexec/squash/releases/tag/dev42) | dev | 2026-11-28 | Android (Termux), Linux, macOS |
+| [dev40](https://github.com/fourtexec/squash/releases/tag/dev40) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
+| [dev39](https://github.com/fourtexec/squash/releases/tag/dev39) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
+| [dev38](https://github.com/fourtexec/squash/releases/tag/dev38) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
+| [dev37](https://github.com/fourtexec/squash/releases/tag/dev37) | dev | 2026-11-27 | Android (Termux), Linux, macOS |
+| [dev36](https://github.com/fourtexec/squash/releases/tag/dev36) | dev | 2026-11-23 | Android (Termux), Linux, macOS |
+| [dev35](https://github.com/fourtexec/squash/releases/tag/dev35) | dev | 2026-11-19 | Android (Termux), Linux, macOS |
+| [dev34](https://github.com/fourtexec/squash/releases/tag/dev34) | dev | 2026-11-16 | Android (Termux), Linux, macOS |
 
 Source code and issues: [github.com/fourtexec/nash](https://github.com/fourtexec/nash).

@@ -11,7 +11,7 @@
       "version": "1.0.1",
       "channel": "stable",
       "date": "2026-11-27T19:05:19Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v1.0.1",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v1.0.1",
       "binaries": [
         {
           "tags": [
@@ -19,7 +19,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-android-aarch64",
           "sha256": "ae2d8e870a7dff2812f7f4925b8a15d381635d4726857f593114e275a9863b88",
           "size": 1375824
         },
@@ -29,7 +29,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-linux-aarch64",
           "sha256": "2900548b865cf539bb3766b55757ac3a89a1d898a24a90b79f7a8ad05d443863",
           "size": 1511632
         },
@@ -39,7 +39,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-linux-x86_64",
           "sha256": "1b008d248f41770b4b22f8756f12cc827c533545de1b63cebb7c53326880778e",
           "size": 1729224
         },
@@ -49,7 +49,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-macos-aarch64",
           "sha256": "1ad27e6b0bca2c7ce6f6e155dd297b86e2ea4e61a64ccb10a7cca72c60785c83",
           "size": 1381808
         },
@@ -59,7 +59,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.1/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.1/nash-macos-x86_64",
           "sha256": "af692e46a43c57d05ca13d890752763afec47edbe0b697aed4fb729d94e05c4a",
           "size": 1466080
         }
@@ -69,7 +69,7 @@
       "version": "1.0.0",
       "channel": "stable",
       "date": "2026-11-27T18:16:45Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v1.0.0",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v1.0.0",
       "binaries": [
         {
           "tags": [
@@ -77,7 +77,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.0/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.0/nash-android-aarch64",
           "sha256": "26917899e0b13691988db372f8fa0f426d40327d277a40e929ce3d72c82ca3e3",
           "size": 1286584
         },
@@ -87,7 +87,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.0/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.0/nash-linux-aarch64",
           "sha256": "8948ffbec94b5f985c5856ddae1e5a8b353e1fd5aa1bebb1110692c2b3c074cd",
           "size": 1446096
         },
@@ -97,7 +97,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.0/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.0/nash-linux-x86_64",
           "sha256": "491cfa3d9a83617d8458898bdef93ca679095c802335762f0cc9a02aaed33cc0",
           "size": 1635016
         },
@@ -107,7 +107,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.0/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.0/nash-macos-aarch64",
           "sha256": "53b9645259bb32b1446a0b1cecc96b7cb8cc848dd3f83b5aa95313c6efd36de3",
           "size": 1282736
         },
@@ -117,7 +117,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v1.0.0/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v1.0.0/nash-macos-x86_64",
           "sha256": "89d3d1c63d5160b9237c4b4645b9b7a4e5bc80fa63cc088dd4c2235adfe48d51",
           "size": 1375952
         }
@@ -127,7 +127,7 @@
       "version": "0.3.1",
       "channel": "stable",
       "date": "2026-11-23T18:20:17Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v0.3.1",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v0.3.1",
       "binaries": [
         {
           "tags": [
@@ -135,7 +135,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.1/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.1/nash-android-aarch64",
           "sha256": "911a538689f7657928a6e055dd1a6ad36fc5d2f607891698c9f018543865c721",
           "size": 1277944
         },
@@ -145,7 +145,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.1/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.1/nash-linux-aarch64",
           "sha256": "e9e08286bbfd2123415b01ebf7194d39eb59907d3c20a6a548a2a0202b4bedaa",
           "size": 1446096
         },
@@ -155,7 +155,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.1/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.1/nash-linux-x86_64",
           "sha256": "c2fc15cfd8eb5462806c6f9344ef084d054ca8dc77ff412e9631e4a945dbd382",
           "size": 1651400
         },
@@ -165,7 +165,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.1/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.1/nash-macos-aarch64",
           "sha256": "06c80c2202d9b74681641e707e19215b26a5963312d949cba74f032504905234",
           "size": 1283296
         },
@@ -175,7 +175,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.1/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.1/nash-macos-x86_64",
           "sha256": "92a5c2724f934d41515f103d822bd17325c004c2f7235c464cc4f20eba0fb3af",
           "size": 1384776
         }
@@ -185,7 +185,7 @@
       "version": "0.3.0",
       "channel": "stable",
       "date": "2026-11-19T13:39:06Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v0.3.0",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v0.3.0",
       "binaries": [
         {
           "tags": [
@@ -193,7 +193,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.0/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.0/nash-android-aarch64",
           "sha256": "4a7b7213d354130050018dfad0a12ab0d8473c0b02bed157180001f686eff907",
           "size": 1277864
         },
@@ -203,7 +203,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.0/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.0/nash-linux-aarch64",
           "sha256": "b26e85dc770f31b9952887df0763f71b1f208b633896921ffde07d30ccc3b037",
           "size": 1446096
         },
@@ -213,7 +213,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.0/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.0/nash-linux-x86_64",
           "sha256": "911ab03bfd639a60d92383fb161726f8a0116216d6eb26dca3ebb05fce74c933",
           "size": 1643208
         },
@@ -223,7 +223,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.0/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.0/nash-macos-aarch64",
           "sha256": "a143ef2fccc41b7fa6cfc52af305225bcb356bfac46664172db1b98a895fa59c",
           "size": 1283296
         },
@@ -233,7 +233,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.3.0/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.3.0/nash-macos-x86_64",
           "sha256": "7758636e9beeeaa670cde87004a5f4bb262c1fc3a71cded3d74c1efb4c8a65b5",
           "size": 1380648
         }
@@ -243,7 +243,7 @@
       "version": "0.2.0",
       "channel": "stable",
       "date": "2026-11-15T10:09:13Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v0.2.0",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v0.2.0",
       "binaries": [
         {
           "tags": [
@@ -251,7 +251,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.2.0/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.2.0/nash-android-aarch64",
           "sha256": "84b0e806d7875714efa162665aad25bab4c67b04fdca8a29d34bc9b967d4da60",
           "size": 1275472
         },
@@ -261,7 +261,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.2.0/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.2.0/nash-linux-aarch64",
           "sha256": "eafd105579aaf32724564f912157b2e1ced3426d5c9637698bace75757012085",
           "size": 1446096
         },
@@ -271,7 +271,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.2.0/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.2.0/nash-linux-x86_64",
           "sha256": "51d8efae5de80d0dec43ace34f5157394e78e015781f71f9b35beacbe2de7188",
           "size": 1643208
         },
@@ -281,7 +281,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.2.0/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.2.0/nash-macos-aarch64",
           "sha256": "685498fbde74ee54f09e5214551d6dbcf410756daea37bc702b6b8015af693ab",
           "size": 1266672
         },
@@ -291,7 +291,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.2.0/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.2.0/nash-macos-x86_64",
           "sha256": "6ab0f541c0ec6897d7c6e4fe8b4f7d3cb3a451c2b394482e6483c5d5a5c19e44",
           "size": 1380560
         }
@@ -301,7 +301,7 @@
       "version": "0.1.0.7",
       "channel": "stable",
       "date": "2026-11-15T09:01:43Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v0.1.0.7",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v0.1.0.7",
       "binaries": [
         {
           "tags": [
@@ -309,7 +309,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.7/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.7/nash-android-aarch64",
           "sha256": "160388b1b9873fbd3c39c9d4db22a2e409abe5fb0c5b581283054a876cf39bcd",
           "size": 1211664
         },
@@ -319,7 +319,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.7/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.7/nash-linux-aarch64",
           "sha256": "0b199321fac65e1828d1fa86afda81c0f7509d11e2d1a25f4546d14bbaf61913",
           "size": 1380560
         },
@@ -329,7 +329,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.7/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.7/nash-linux-x86_64",
           "sha256": "3118b72ce2da44eb0523dd195a2de9181b6c087df13a0222a55f6abfcb790d9b",
           "size": 1589960
         },
@@ -339,7 +339,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.7/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.7/nash-macos-aarch64",
           "sha256": "261ec652c8370062ff9b091549054ce30e998d7c9639bc5294d16db94143a044",
           "size": 1233584
         },
@@ -349,7 +349,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.7/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.7/nash-macos-x86_64",
           "sha256": "8022ba211091d28b6184cc54b76e29ce1065eff61dd26aa5b18e43aeb0b47bd4",
           "size": 1331264
         }
@@ -359,7 +359,7 @@
       "version": "0.1.0.5",
       "channel": "stable",
       "date": "2026-11-15T08:55:16Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v0.1.0.5",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v0.1.0.5",
       "binaries": [
         {
           "tags": [
@@ -367,7 +367,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.5/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.5/nash-android-aarch64",
           "sha256": "160388b1b9873fbd3c39c9d4db22a2e409abe5fb0c5b581283054a876cf39bcd",
           "size": 1211664
         },
@@ -377,7 +377,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.5/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.5/nash-linux-aarch64",
           "sha256": "0b199321fac65e1828d1fa86afda81c0f7509d11e2d1a25f4546d14bbaf61913",
           "size": 1380560
         },
@@ -387,7 +387,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.5/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.5/nash-linux-x86_64",
           "sha256": "3118b72ce2da44eb0523dd195a2de9181b6c087df13a0222a55f6abfcb790d9b",
           "size": 1589960
         },
@@ -397,7 +397,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.5/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.5/nash-macos-aarch64",
           "sha256": "261ec652c8370062ff9b091549054ce30e998d7c9639bc5294d16db94143a044",
           "size": 1233584
         },
@@ -407,7 +407,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0.5/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0.5/nash-macos-x86_64",
           "sha256": "8022ba211091d28b6184cc54b76e29ce1065eff61dd26aa5b18e43aeb0b47bd4",
           "size": 1331264
         }
@@ -417,7 +417,7 @@
       "version": "0.1.0",
       "channel": "stable",
       "date": "2026-11-15T08:51:39Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/v0.1.0",
+      "page": "https://github.com/fourtexec/squash/releases/tag/v0.1.0",
       "binaries": [
         {
           "tags": [
@@ -425,7 +425,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0/nash-android-aarch64",
           "sha256": "160388b1b9873fbd3c39c9d4db22a2e409abe5fb0c5b581283054a876cf39bcd",
           "size": 1211664
         },
@@ -435,7 +435,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0/nash-linux-aarch64",
           "sha256": "0b199321fac65e1828d1fa86afda81c0f7509d11e2d1a25f4546d14bbaf61913",
           "size": 1380560
         },
@@ -445,7 +445,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0/nash-linux-x86_64",
           "sha256": "3118b72ce2da44eb0523dd195a2de9181b6c087df13a0222a55f6abfcb790d9b",
           "size": 1589960
         },
@@ -455,7 +455,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0/nash-macos-aarch64",
           "sha256": "261ec652c8370062ff9b091549054ce30e998d7c9639bc5294d16db94143a044",
           "size": 1233584
         },
@@ -465,7 +465,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/v0.1.0/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/v0.1.0/nash-macos-x86_64",
           "sha256": "8022ba211091d28b6184cc54b76e29ce1065eff61dd26aa5b18e43aeb0b47bd4",
           "size": 1331264
         }
@@ -475,7 +475,7 @@
       "version": "dev52",
       "channel": "dev",
       "date": "2026-12-10T07:36:32Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev52",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev52",
       "binaries": [
         {
           "tags": [
@@ -483,7 +483,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev52/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev52/nash-android-aarch64",
           "sha256": "0b70dee8b41657a233cf85de15bafb2ecb669dbbd1a0e111eb1a82f3137011cd",
           "size": 1630912
         },
@@ -493,7 +493,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev52/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev52/nash-linux-aarch64",
           "sha256": "0084b2f12b1641ffb87248438d7ad7ffd33a90e195911ed9db331b3d8c645b22",
           "size": 1839408
         },
@@ -503,7 +503,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev52/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev52/nash-linux-x86_64",
           "sha256": "b00e8f611b52988a17adc305a8a0d82c9268b02ea16e79c86e40b04a08325d1f",
           "size": 2073400
         },
@@ -513,7 +513,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev52/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev52/nash-macos-aarch64",
           "sha256": "d286dbed2c7d59bd6733d920893c695173ae779b2d71ba515e6dbef024fe8229",
           "size": 1614144
         },
@@ -523,7 +523,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev52/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev52/nash-macos-x86_64",
           "sha256": "4eb4d5b8b99649091e79e16f0d5fc203a14bdfad1c1ebba0c62e330ad1ee28ec",
           "size": 1749224
         }
@@ -533,7 +533,7 @@
       "version": "dev51",
       "channel": "dev",
       "date": "2026-12-10T07:34:02Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev51",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev51",
       "binaries": [
         {
           "tags": [
@@ -541,7 +541,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev51/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev51/nash-android-aarch64",
           "sha256": "4e99a0e702c6224f21543fa7faf0df601ab7e20018f18a861eeec2519250855e",
           "size": 1630912
         },
@@ -551,7 +551,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev51/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev51/nash-linux-aarch64",
           "sha256": "517aef8ef217bb41bdc08714f98a8cf89d96f4fcfe2d8f8bea1bbac1fa0c1d0d",
           "size": 1839408
         },
@@ -561,7 +561,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev51/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev51/nash-linux-x86_64",
           "sha256": "fde943c683273c566c943849c0c0f26f8084b4b6040c053b228d36bb63f177c5",
           "size": 2073400
         },
@@ -571,7 +571,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev51/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev51/nash-macos-aarch64",
           "sha256": "bc00bc70609cd53cf3b3eafe3e5b389a169387377c3208a0e49dc5d8cd024d6c",
           "size": 1614144
         },
@@ -581,7 +581,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev51/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev51/nash-macos-x86_64",
           "sha256": "72f53e2b7df5fa9ac6140078ea16f0f4dc637bbd562903f6782c2771d08abffb",
           "size": 1749224
         }
@@ -591,7 +591,7 @@
       "version": "dev50",
       "channel": "dev",
       "date": "2026-12-10T07:12:53Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev50",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev50",
       "binaries": [
         {
           "tags": [
@@ -599,7 +599,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev50/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev50/nash-android-aarch64",
           "sha256": "efdb53a2cb1c46fa2389db119632fe656ef46ae08bfe8a0755dc1d29aa016e64",
           "size": 1630912
         },
@@ -609,7 +609,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev50/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev50/nash-linux-aarch64",
           "sha256": "0ff7d8cb9856133cd9bc435ddb14d29d038e38619693b1fb42dc375aaea56dd2",
           "size": 1839408
         },
@@ -619,7 +619,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev50/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev50/nash-linux-x86_64",
           "sha256": "93c29481bc31edfb3b6660c29912eb627e17d2934f2104db2bf7322ab7ca2290",
           "size": 2073400
         },
@@ -629,7 +629,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev50/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev50/nash-macos-aarch64",
           "sha256": "be4a7d2bc4d3b273b76ac4ab498d9766e748797a32f8cef1383764f949d4a14c",
           "size": 1614144
         },
@@ -639,7 +639,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev50/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev50/nash-macos-x86_64",
           "sha256": "d7f66696e9870da4fce15496abe1eab3ff98dff10c67786a44ba1d82627382b5",
           "size": 1749224
         }
@@ -649,7 +649,7 @@
       "version": "dev49",
       "channel": "dev",
       "date": "2026-12-02T19:12:50Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev49",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev49",
       "binaries": [
         {
           "tags": [
@@ -657,7 +657,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev49/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev49/nash-android-aarch64",
           "sha256": "a4ee5f41e550aea4552754fd48608f73904370dfc59edee08f06862ea6914f33",
           "size": 1575472
         },
@@ -667,7 +667,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev49/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev49/nash-linux-aarch64",
           "sha256": "b3d7eb8623a4dbfb4573bc3f231cd0531ca9c80596e84340ff58a92cae31f239",
           "size": 1773872
         },
@@ -677,7 +677,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev49/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev49/nash-linux-x86_64",
           "sha256": "72278ca8777a2ffa199dc50be3fa6cf831bb5ea98160d83f5a4ead8a78267bec",
           "size": 2007864
         },
@@ -687,7 +687,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev49/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev49/nash-macos-aarch64",
           "sha256": "87c18f8a6f5a2413d04def4e84bdbf3954799620dcf2342927c4da2a363cd490",
           "size": 1564544
         },
@@ -697,7 +697,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev49/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev49/nash-macos-x86_64",
           "sha256": "ac5b9a5ab36d41ff6b15370587a4d773bb275f1b7e48e89c331eb870c2fea20f",
           "size": 1683624
         }
@@ -707,7 +707,7 @@
       "version": "dev48",
       "channel": "dev",
       "date": "2026-12-01T16:54:25Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev48",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev48",
       "binaries": [
         {
           "tags": [
@@ -715,7 +715,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev48/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev48/nash-android-aarch64",
           "sha256": "4ce7b03d579677a75cc85000b1a94b6432ac757d35a7b6c06994ec381d24504c",
           "size": 1575472
         },
@@ -725,7 +725,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev48/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev48/nash-linux-aarch64",
           "sha256": "d325d2b0fabb447db03a0782d1e979033af91c36c1ff9cb6637afe47d7dd64c1",
           "size": 1773872
         },
@@ -735,7 +735,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev48/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev48/nash-linux-x86_64",
           "sha256": "262e08d25606f7fc139e4a0096789721a8a31bb81dfb2d4e0fe0905bdfe95935",
           "size": 2007864
         },
@@ -745,7 +745,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev48/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev48/nash-macos-aarch64",
           "sha256": "d5ea0f1834fe2113f5d8f50e843e84a528fd5ae045baf772861a3f0d2f00a7c5",
           "size": 1564544
         },
@@ -755,7 +755,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev48/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev48/nash-macos-x86_64",
           "sha256": "943e73c4ddefd9c2eb43319d811193245bac77bc2aeeab0573e7d9c48f61fd59",
           "size": 1683624
         }
@@ -765,7 +765,7 @@
       "version": "dev47",
       "channel": "dev",
       "date": "2026-12-01T16:26:48Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev47",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev47",
       "binaries": [
         {
           "tags": [
@@ -773,7 +773,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev47/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev47/nash-android-aarch64",
           "sha256": "95b496e076489c790e5b97cd7c43582d28c32f5d89297920e166972d636620b1",
           "size": 1555616
         },
@@ -783,7 +783,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev47/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev47/nash-linux-aarch64",
           "sha256": "d507ef1884782ac4ff6c0fda31a69d68dd1fcc94e8d70e3bb918e0ab1aea7120",
           "size": 1708336
         },
@@ -793,7 +793,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev47/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev47/nash-linux-x86_64",
           "sha256": "d7da7a088856236b3617d5c0470edaf076baba29ba37419cd0e00d50416438c6",
           "size": 1979192
         },
@@ -803,7 +803,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev47/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev47/nash-macos-aarch64",
           "sha256": "303c93d3894eeaec5c5b7886f55fb82dd0c21567b37d2a3b87aa23da6585dab4",
           "size": 1547984
         },
@@ -813,7 +813,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev47/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev47/nash-macos-x86_64",
           "sha256": "ee641f74171f34f228cb42d88285eeeebda07db9c51259cfec7b799df7d4da23",
           "size": 1663112
         }
@@ -823,7 +823,7 @@
       "version": "dev46",
       "channel": "dev",
       "date": "2026-12-01T16:09:59Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev46",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev46",
       "binaries": [
         {
           "tags": [
@@ -831,7 +831,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev46/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev46/nash-android-aarch64",
           "sha256": "408f6d060761eceef62ed408aa251abb58d298473fc2e49903bf7bcec405d80f",
           "size": 1555616
         },
@@ -841,7 +841,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev46/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev46/nash-linux-aarch64",
           "sha256": "6e6860edef61180f8b6c4a428970343dd375dfd81f6861c39da67d94d48a0020",
           "size": 1708336
         },
@@ -851,7 +851,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev46/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev46/nash-linux-x86_64",
           "sha256": "9a701c5b0de9bc0490c10db7c34853fb466e048b6f93e3312741c48e068d9471",
           "size": 1979192
         },
@@ -861,7 +861,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev46/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev46/nash-macos-aarch64",
           "sha256": "a84e728ba7cb1474abb5edcc6bbea4a33e4e0bd9a55b4eff0335a1f2d87de515",
           "size": 1547984
         },
@@ -871,7 +871,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev46/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev46/nash-macos-x86_64",
           "sha256": "ea3e58081a089354fb8303c0690f357b36a7d84435c63364c039ee8128dc3272",
           "size": 1663112
         }
@@ -881,7 +881,7 @@
       "version": "dev45",
       "channel": "dev",
       "date": "2026-11-28T17:55:46Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev45",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev45",
       "binaries": [
         {
           "tags": [
@@ -889,7 +889,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev45/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev45/nash-android-aarch64",
           "sha256": "79128e3f8e021bc3c6fe4a57c7867eea0e3d8a36c519d58ef422c6f21b9c105a",
           "size": 1345888
         },
@@ -899,7 +899,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev45/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev45/nash-linux-aarch64",
           "sha256": "61f6d4880319a61612f721bbe9b7359f19c0f8bc733dfed614580ec6ef68e40e",
           "size": 1511624
         },
@@ -909,7 +909,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev45/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev45/nash-linux-x86_64",
           "sha256": "9ed2cc112e923a8ceb3ca1831964ca439ac8a744c552d37b3d962210084d98b4",
           "size": 1700552
         },
@@ -919,7 +919,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev45/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev45/nash-macos-aarch64",
           "sha256": "8243eb62873e633d309c44a322dcebfcaa980c14b4073ea345e822557923f39b",
           "size": 1348848
         },
@@ -929,7 +929,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev45/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev45/nash-macos-x86_64",
           "sha256": "a843a79f9c2a72fc66e93c6ef869133eceec81ec024f25e764254ffbaad4c24d",
           "size": 1441576
         }
@@ -939,7 +939,7 @@
       "version": "dev44",
       "channel": "dev",
       "date": "2026-11-28T17:43:41Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev44",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev44",
       "binaries": [
         {
           "tags": [
@@ -947,7 +947,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev44/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev44/nash-android-aarch64",
           "sha256": "800655ca1ee61723bbd0825a7ff5d1c49e8da71178f1c6e6c8282281dba47c1c",
           "size": 1345888
         },
@@ -957,7 +957,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev44/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev44/nash-linux-aarch64",
           "sha256": "ab00abc73da3d3662092a04a3a75a6629b9da64fa80d9ab2fde1e0a549505971",
           "size": 1511624
         },
@@ -967,7 +967,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev44/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev44/nash-linux-x86_64",
           "sha256": "f23f6c3f1d33f86194a6ab21d25b936947bd190cc8e64f433923fe725abf098b",
           "size": 1700552
         },
@@ -977,7 +977,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev44/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev44/nash-macos-aarch64",
           "sha256": "7dfc758218a8c0e730e11f0b7935704c8ea4a84ec27a17abe02980cd4f43c5a4",
           "size": 1348848
         },
@@ -987,7 +987,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev44/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev44/nash-macos-x86_64",
           "sha256": "15da1dfe6accee0c13dba2ac57a47e5b37495fdc936e8ed8075b9477be4b3283",
           "size": 1441576
         }
@@ -997,7 +997,7 @@
       "version": "dev43",
       "channel": "dev",
       "date": "2026-11-28T17:00:02Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev43",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev43",
       "binaries": [
         {
           "tags": [
@@ -1005,7 +1005,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev43/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev43/nash-android-aarch64",
           "sha256": "89abfac37112921fcce416fcc2f770242b9388791e95c4a6f489ed3ab3873a06",
           "size": 1345936
         },
@@ -1015,7 +1015,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev43/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev43/nash-linux-aarch64",
           "sha256": "d27731f7c487ca3bf4aaf0268b6b1ed3b370b6a92fb7c6c54a2986e87d6bd98c",
           "size": 1511624
         },
@@ -1025,7 +1025,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev43/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev43/nash-linux-x86_64",
           "sha256": "79250b8fc6623b2835870e53918380f12120c1d2d5004e12b396062b2f5ff01a",
           "size": 1700552
         },
@@ -1035,7 +1035,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev43/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev43/nash-macos-aarch64",
           "sha256": "a66575740da0177e35e9d66fcff5f8dbd8e10c421bf6fb5722f9f4305ccab809",
           "size": 1348848
         },
@@ -1045,7 +1045,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev43/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev43/nash-macos-x86_64",
           "sha256": "ae9d7baa0cccd63ce8d745cd4dce65f27529a05a801020f2a1427f446bccba87",
           "size": 1441576
         }
@@ -1055,7 +1055,7 @@
       "version": "dev42",
       "channel": "dev",
       "date": "2026-11-28T16:01:50Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev42",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev42",
       "binaries": [
         {
           "tags": [
@@ -1063,7 +1063,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev42/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev42/nash-android-aarch64",
           "sha256": "9a2dcb1fbd6a771979a8cf8d446fdee47691b88d763228dc6ce7763fc4f833cc",
           "size": 1433792
         },
@@ -1073,7 +1073,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev42/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev42/nash-linux-aarch64",
           "sha256": "92fbc013215c8fc35d2de97b0414daa88fd0b8e5b187883d1a6bed7d6b959d4f",
           "size": 1577168
         },
@@ -1083,7 +1083,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev42/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev42/nash-linux-x86_64",
           "sha256": "34ae3e4f194a4d87e75ead051691ebf1922e4ab11cc66cf7eb248bc756a5ec82",
           "size": 1798856
         },
@@ -1093,7 +1093,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev42/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev42/nash-macos-aarch64",
           "sha256": "2576fe9ede0be3730d303cc27d4081e57268f0de24427cf5f485b5d8f33cb0aa",
           "size": 1431632
         },
@@ -1103,7 +1103,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev42/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev42/nash-macos-x86_64",
           "sha256": "aa68dfde51f2ceb590f807af241ffd111948ac728fae3413a8b195a3ac881e82",
           "size": 1531952
         }
@@ -1113,7 +1113,7 @@
       "version": "dev40",
       "channel": "dev",
       "date": "2026-11-27T18:14:46Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev40",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev40",
       "binaries": [
         {
           "tags": [
@@ -1121,7 +1121,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev40/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev40/nash-android-aarch64",
           "sha256": "30d0b8d57d7d1560a9ab052aceca4f3bfa664a3346d967788692c5f728bee5c8",
           "size": 1286584
         },
@@ -1131,7 +1131,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev40/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev40/nash-linux-aarch64",
           "sha256": "ff2a6b86242f7c89a763999c1e8b3b34fb02b9f4de35ba93e0e78209a990f7a7",
           "size": 1446096
         },
@@ -1141,7 +1141,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev40/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev40/nash-linux-x86_64",
           "sha256": "ba49da26969d06ab0365f9a8374e0b546202ba07503c96a0deffc8753fd53cca",
           "size": 1635016
         },
@@ -1151,7 +1151,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev40/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev40/nash-macos-aarch64",
           "sha256": "92235b372a540a30d3d10443f0d618caacc9e7a9d80754e038b7c547319f7b6f",
           "size": 1282736
         },
@@ -1161,7 +1161,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev40/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev40/nash-macos-x86_64",
           "sha256": "036992e185600421c1c86c2280e628851e7f7f6686dddc0fe66c06b17f426476",
           "size": 1375952
         }
@@ -1171,7 +1171,7 @@
       "version": "dev39",
       "channel": "dev",
       "date": "2026-11-27T18:11:21Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev39",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev39",
       "binaries": [
         {
           "tags": [
@@ -1179,7 +1179,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev39/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev39/nash-android-aarch64",
           "sha256": "1697234fdc2e70caf2c71c481419d031c3d37eb2e3ea38e7f15c890de7bbd3ca",
           "size": 1286584
         },
@@ -1189,7 +1189,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev39/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev39/nash-linux-aarch64",
           "sha256": "f64db37d5384d8303c2ae45e7064e86fea3764d120c4e4c5cb5210b878e50a08",
           "size": 1446096
         },
@@ -1199,7 +1199,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev39/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev39/nash-linux-x86_64",
           "sha256": "541380cd48c021eae43b4797289d8c6bcb769977a05332b7ca210bc527f96ebc",
           "size": 1635016
         },
@@ -1209,7 +1209,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev39/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev39/nash-macos-aarch64",
           "sha256": "b5ee754871287450174c92ef9678ea0498d253788bf7ef9b6785fa0a7558eb2a",
           "size": 1282736
         },
@@ -1219,7 +1219,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev39/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev39/nash-macos-x86_64",
           "sha256": "722accc1dae62c3fc841c90e5eb93a49505f8610b436862fc889c840a5b4d602",
           "size": 1375952
         }
@@ -1229,7 +1229,7 @@
       "version": "dev38",
       "channel": "dev",
       "date": "2026-11-27T17:35:04Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev38",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev38",
       "binaries": [
         {
           "tags": [
@@ -1237,7 +1237,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev38/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev38/nash-android-aarch64",
           "sha256": "af3fa553e845cbfeb0f999debc2208da562b78daefe7d00eac3637109f164242",
           "size": 1278296
         },
@@ -1247,7 +1247,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev38/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev38/nash-linux-aarch64",
           "sha256": "1789279d8f4ec7d48c6d3a77fd6329c7621aecad9d55ad17a26a06218ff9e311",
           "size": 1446096
         },
@@ -1257,7 +1257,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev38/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev38/nash-linux-x86_64",
           "sha256": "7a885fd3abbfbd7b2f206b457c03ce1ca1c125f228fa514671a8c99cf411a96a",
           "size": 1630920
         },
@@ -1267,7 +1267,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev38/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev38/nash-macos-aarch64",
           "sha256": "2d4426f1b6bbc09510634891c9a3f4aa7423c953c2b8744e151f7895e5191d32",
           "size": 1282736
         },
@@ -1277,7 +1277,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev38/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev38/nash-macos-x86_64",
           "sha256": "0b39474c38e3815eed8d7904ab8653ff68fc59495d68d99a72b7286b9c558456",
           "size": 1367752
         }
@@ -1287,7 +1287,7 @@
       "version": "dev37",
       "channel": "dev",
       "date": "2026-11-27T15:48:14Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev37",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev37",
       "binaries": [
         {
           "tags": [
@@ -1295,7 +1295,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev37/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev37/nash-android-aarch64",
           "sha256": "0cd0562af8ea6e7e8b61f6021b4795fec7411c84ebc81a2bed643bb64332035f",
           "size": 1271824
         },
@@ -1305,7 +1305,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev37/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev37/nash-linux-aarch64",
           "sha256": "96b491ef8a1503c4dc291a83ee1fc7f6571a3bded91c074babe3e209a11c3203",
           "size": 1446096
         },
@@ -1315,7 +1315,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev37/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev37/nash-linux-x86_64",
           "sha256": "67a4f0d786a9636c39a83a2dd2eec63d418148be06e733bd30ae5f8b22dbebfb",
           "size": 1622728
         },
@@ -1325,7 +1325,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev37/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev37/nash-macos-aarch64",
           "sha256": "9825d53d51ab5b22a033f896832973e62e1edaa7d4e794d8928b1211e716f3c0",
           "size": 1266208
         },
@@ -1335,7 +1335,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev37/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev37/nash-macos-x86_64",
           "sha256": "abc3d1e63f8e9421b3b616da41fc001bb6a5ee082e323e4bc2155bb8f9b835fe",
           "size": 1359544
         }
@@ -1345,7 +1345,7 @@
       "version": "dev36",
       "channel": "dev",
       "date": "2026-11-23T18:10:46Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev36",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev36",
       "binaries": [
         {
           "tags": [
@@ -1353,7 +1353,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev36/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev36/nash-android-aarch64",
           "sha256": "a2d12fdbb169dbb6d9fb132cee5d6ee09777666c7b067309376869b8f4969c82",
           "size": 1277944
         },
@@ -1363,7 +1363,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev36/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev36/nash-linux-aarch64",
           "sha256": "929e10149d4a49cd7707d7fcdd252512a405446f111e91860e1e3734bf8fd402",
           "size": 1446096
         },
@@ -1373,7 +1373,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev36/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev36/nash-linux-x86_64",
           "sha256": "30f776175529c02308887a9f436b3a055545876063b8dc724f80c39d066bfce8",
           "size": 1651400
         },
@@ -1383,7 +1383,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev36/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev36/nash-macos-aarch64",
           "sha256": "b20c4e0e99a1de1b1c7464ed67d1b9c5d0f1cb606b5d73e825fd5a9b833ee40b",
           "size": 1283296
         },
@@ -1393,7 +1393,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev36/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev36/nash-macos-x86_64",
           "sha256": "c22ed428c298bae09e7057a53fb495e4196029bb1a5f6f3aa41c237efe04c98e",
           "size": 1384776
         }
@@ -1403,7 +1403,7 @@
       "version": "dev35",
       "channel": "dev",
       "date": "2026-11-19T13:38:57Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev35",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev35",
       "binaries": [
         {
           "tags": [
@@ -1411,7 +1411,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev35/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev35/nash-android-aarch64",
           "sha256": "b737d76ba89ff94d66f0080ba9974432f958d41692038b3b43c8ef033f0b8bef",
           "size": 1277864
         },
@@ -1421,7 +1421,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev35/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev35/nash-linux-aarch64",
           "sha256": "1e044dfdbea61bb0a5cf521a49b7ce79cfc2ec8e095608cee0b18d37ae73b120",
           "size": 1446096
         },
@@ -1431,7 +1431,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev35/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev35/nash-linux-x86_64",
           "sha256": "4b903281f0764ac37a742981b4b2bc55bdca1222f18d7cad6eea316269fdd8aa",
           "size": 1651400
         },
@@ -1441,7 +1441,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev35/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev35/nash-macos-aarch64",
           "sha256": "e508b55490dc2d707257a18550bd14c3c2e33c48225bacc76226074a442af1ea",
           "size": 1266768
         },
@@ -1451,7 +1451,7 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev35/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev35/nash-macos-x86_64",
           "sha256": "ff9049d60ba1acb80a818505e89320d0aaae6915c92691ba242df71acb422878",
           "size": 1380648
         }
@@ -1461,7 +1461,7 @@
       "version": "dev34",
       "channel": "dev",
       "date": "2026-11-16T13:49:06Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev34",
+      "page": "https://github.com/fourtexec/squash/releases/tag/dev34",
       "binaries": [
         {
           "tags": [
@@ -1469,7 +1469,7 @@
             "arm64"
           ],
           "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev34/nash-android-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev34/nash-android-aarch64",
           "sha256": "aff70080f4578da44e8b980c3dc4dea3017c35e1d034141fc63f10200fa264ad",
           "size": 1277848
         },
@@ -1479,7 +1479,7 @@
             "arm64"
           ],
           "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev34/nash-linux-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev34/nash-linux-aarch64",
           "sha256": "c123cb65c2b2656c8fff0a5017b43592ceedcb1a41a74170225270fc05bdf1a1",
           "size": 1446096
         },
@@ -1489,7 +1489,7 @@
             "amd64"
           ],
           "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev34/nash-linux-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev34/nash-linux-x86_64",
           "sha256": "a87008b957130ac76d9c92469588d554ce2ad16bdbb5390c06fcd0ea8cee1e8b",
           "size": 1643208
         },
@@ -1499,7 +1499,7 @@
             "arm64"
           ],
           "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev34/nash-macos-aarch64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev34/nash-macos-aarch64",
           "sha256": "f8100e3dccffee512e4e3bcc0f484c62dfff3a6bc04c9bc507c22f3b6c6f9191",
           "size": 1266768
         },
@@ -1509,125 +1509,9 @@
             "amd64"
           ],
           "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev34/nash-macos-x86_64",
+          "url": "https://github.com/fourtexec/squash/releases/download/dev34/nash-macos-x86_64",
           "sha256": "65e8487c468f82acb86402b3ddbd443c3a74166540e58dcd6c16a9e828b03c5b",
           "size": 1380648
-        }
-      ]
-    },
-    {
-      "version": "dev33",
-      "channel": "dev",
-      "date": "2026-11-15T21:01:59Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev33",
-      "binaries": [
-        {
-          "tags": [
-            "android",
-            "arm64"
-          ],
-          "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev33/nash-android-aarch64",
-          "sha256": "89fa72c1bfc8e4c825667bf95f5b8633f37de9a3ae6515c857ecece7cb36c279",
-          "size": 1277128
-        },
-        {
-          "tags": [
-            "linux",
-            "arm64"
-          ],
-          "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev33/nash-linux-aarch64",
-          "sha256": "4d90528f5570f0762ccc804bccc5f4af76e2180de5c5a81711b72051006e18b4",
-          "size": 1446096
-        },
-        {
-          "tags": [
-            "linux",
-            "amd64"
-          ],
-          "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev33/nash-linux-x86_64",
-          "sha256": "be560964ec0157cc13a0ca8df878f822e8d043d346289872e99076c1b27f9666",
-          "size": 1643208
-        },
-        {
-          "tags": [
-            "macos",
-            "arm64"
-          ],
-          "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev33/nash-macos-aarch64",
-          "sha256": "aa285959ceb5a2d8ff9f171ba705701f6c1ebe0d561f2cb151ce82129d205db3",
-          "size": 1266768
-        },
-        {
-          "tags": [
-            "macos",
-            "amd64"
-          ],
-          "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev33/nash-macos-x86_64",
-          "sha256": "6f1d326822c1c870f6f7edbef56db573fe14493ae10282c7d5461c05441fa11a",
-          "size": 1380648
-        }
-      ]
-    },
-    {
-      "version": "dev32",
-      "channel": "dev",
-      "date": "2026-11-15T20:33:53Z",
-      "page": "https://github.com/fourtexec/nash/releases/tag/dev32",
-      "binaries": [
-        {
-          "tags": [
-            "android",
-            "arm64"
-          ],
-          "name": "nash-android-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev32/nash-android-aarch64",
-          "sha256": "a298b06f0f94e3b6aba4595a3acf42c83341c60f7c29f33df79a1cfaea6db539",
-          "size": 1276632
-        },
-        {
-          "tags": [
-            "linux",
-            "arm64"
-          ],
-          "name": "nash-linux-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev32/nash-linux-aarch64",
-          "sha256": "83b5883ce89826baa54c3be65eefc8efcd2934936a8a390cd1275682ce420c2a",
-          "size": 1446096
-        },
-        {
-          "tags": [
-            "linux",
-            "amd64"
-          ],
-          "name": "nash-linux-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev32/nash-linux-x86_64",
-          "sha256": "19f80fedaa8e3584c946c455ce0a441bcb71a7d073678dbd7ee55be97bb7b4ba",
-          "size": 1647304
-        },
-        {
-          "tags": [
-            "macos",
-            "arm64"
-          ],
-          "name": "nash-macos-aarch64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev32/nash-macos-aarch64",
-          "sha256": "33ea4efa161ab88090c6e51a68ff22de495fb92e284bbe6ed123abb7f395b766",
-          "size": 1266768
-        },
-        {
-          "tags": [
-            "macos",
-            "amd64"
-          ],
-          "name": "nash-macos-x86_64",
-          "url": "https://github.com/fourtexec/nash/releases/download/dev32/nash-macos-x86_64",
-          "sha256": "868c1d96d9593bb40370e0994a9d02122b5ebca41fbf9c79aceb78b5b3c4adc0",
-          "size": 1384736
         }
       ]
     }
